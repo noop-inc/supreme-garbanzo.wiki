@@ -1,4 +1,4 @@
-- Issues
+- [Issues](https://github.com/noop-cloud/supreme-garbanzo/issues)
   - Bugs
   - Feature Requests
 - Discussions
