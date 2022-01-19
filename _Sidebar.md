@@ -1,5 +1,9 @@
 # Quick References
 
+- [Learn](https://noop.app/learn)
+  - [Quickstart](https://noop.app/learn/quickstart)
+  - [Noopfile](https://noop.app/learn/noopfiles)
+  - [Sample Application](https://github.com/noop-cloud/noop-sample-app-covid-19-mobility)
 - [Issues](https://github.com/noop-cloud/supreme-garbanzo/issues)
   - [Bugs](https://github.com/noop-cloud/supreme-garbanzo/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
   - [Feature Requests](https://github.com/noop-cloud/supreme-garbanzo/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement)
